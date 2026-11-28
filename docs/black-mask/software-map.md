@@ -74,3 +74,25 @@ The [OSS research inventory](privacy-security-oss-research.md) links a 136-repos
 Current mobile release priorities stay in [app-plan.md](app-plan.md). Choose complete slices: personal protection/recovery, one small-team grant/revoke flow, one isolated document request, one cross-service access review, then advanced intake/approvals/succession only after key and authority design. The 36 workflows are a catalogue, not simultaneous release commitments.
 
 Related: [privacy controls](privacy-controls-plan.md), [individual and organization plan](individual-and-organization-security-plan.md), [problem–solution map](problem-solution-map.md), [monetization](monetization-plan.md), and [Forge software map](https://github.com/Blackmarket-coa/Forge/blob/master/SOFTWARE_MAP.md).
+
+## Ecosystem business and organization gaps — November 28, 2026
+
+The [shared ten-gap register](ecosystem-gaps-and-app-ownership.md) records source-backed foundations, proposed scope and completion criteria. This section maps Blackmask's responsibilities; it does not claim the gaps are implemented or verified in production.
+
+**Primary ownership:** [G04](ecosystem-gaps-and-app-ownership.md#g04)
+
+| Gap | Capability | Blackmask responsibility |
+| --- | --- | --- |
+| [G01](ecosystem-gaps-and-app-ownership.md#g01) | Complete merchant accounting | Support: protect selected accounting attachments and scoped sharing without a duplicate financial ledger. |
+| [G02](ecosystem-gaps-and-app-ownership.md#g02) | Payroll and employee administration | Support: protected personnel documents and private sharing; FBM owns payroll records/workflows. |
+| [G03](ecosystem-gaps-and-app-ownership.md#g03) | Customer relationships and support | Support: authorized private business conversations linked to FBM's customer workflow where supported. |
+| [G04](ecosystem-gaps-and-app-ownership.md#g04) | Collaborative office workspace | Primary: proposed private Spaces workspace for shared documents/sheets, history, calendars and organizational inbox integration. Evaluate existing services first; this is not an implemented office suite. |
+| [G06](ecosystem-gaps-and-app-ownership.md#g06) | Regional payments and reconciliation | Support: relevant protection and sensitive-record controls; do not make the Vault a general payment-secret store. |
+| [G07](ecosystem-gaps-and-app-ownership.md#g07) | Country-specific business administration | Support: localized private workflows and records with actual language/platform coverage stated. |
+| [G08](ecosystem-gaps-and-app-ownership.md#g08) | Donor, grant, and nonprofit administration | Support: sensitive beneficiary/case documents and selected private coordination. |
+| [G09](ecosystem-gaps-and-app-ownership.md#g09) | Offline forms and field data collection | Support: sensitive field datasets and private handling; Coalition owns project/task field collection. |
+| [G10](ecosystem-gaps-and-app-ownership.md#g10) | Existing-software migration and external connectors | Support: own private communication/protected records and explicit grants; Forge owns external connection configuration. |
+
+Preserve the independent Vault lock and selected-item sharing. External editors/mail services must disclose actual encryption and access; Forge receives no decrypted Vault contents by default.
+
+Retain one-time enhancement ownership, the established applicable 3% coalition sale-fee direction after processing fees, and the intended self-hosted architecture. Keep existing hosted-storage exceptions and transaction-kind policies explicit; this planning update introduces no new fee or subscription. Close a gap only with an end-to-end workflow and recorded country/device/provider/configuration evidence, not a module name or successful connector request.

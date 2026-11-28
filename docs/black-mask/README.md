@@ -127,3 +127,10 @@ repo boundary** and **Feature → subsystem map** sections, which orient you to 
 net-new. For product intent and the Blackout relationship, read [`product-strategy.md`](./product-strategy.md).
 The two load-bearing reuse decisions are that the **persona vault reuses the existing `Identity` cipher type**
 and that **email aliasing is already built** (the SimpleLogin forwarder); both are explained in depth there.
+
+## Ecosystem gap register — November 28, 2026
+
+- [BMC ecosystem gaps and app ownership](ecosystem-gaps-and-app-ownership.md) — all ten gaps, existing foundations, primary/supporting apps, proposed entry points, completion criteria and delivery order.
+- [Blackmask responsibility map](software-map.md#ecosystem-business-and-organization-gaps--november-28-2026) — primary ownership of G04 plus explicit cross-app boundaries.
+
+The register is a planning snapshot. It does not promote partial or proposed capabilities to deployed or verified status.
