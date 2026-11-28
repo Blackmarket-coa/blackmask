@@ -74,3 +74,22 @@ The [OSS research inventory](privacy-security-oss-research.md) links a 136-repos
 Current mobile release priorities stay in [app-plan.md](app-plan.md). Choose complete slices: personal protection/recovery, one small-team grant/revoke flow, one isolated document request, one cross-service access review, then advanced intake/approvals/succession only after key and authority design. The 36 workflows are a catalogue, not simultaneous release commitments.
 
 Related: [privacy controls](privacy-controls-plan.md), [individual and organization plan](individual-and-organization-security-plan.md), [problem–solution map](problem-solution-map.md), [monetization](monetization-plan.md), and [Forge software map](https://github.com/Blackmarket-coa/Forge/blob/master/SOFTWARE_MAP.md).
+
+## 7. Blackout live participation privacy map — November 28, 2026
+
+**Status:** Planned applicability and acceptance, not implemented protections. [Blackout's live participation map](https://github.com/Blackmarket-coa/blackout/blob/14d2db501197f93130cd24a4cf3797739ba902bc/docs/features/BLACKOUT_LIVE_PARTICIPATION_FEATURE_MAP.md) owns the public room, panel/queue, gifts, Perks, goals, missions and audience counters. Blackmask provides supported privacy choices and private coordination; it does not host a duplicate live room or payment ledger.
+
+| Existing Protection & privacy section | Live-related application | Boundary |
+| --- | --- | --- |
+| Screen & notifications | Conceal private backstage chat, identity context and sensitive notifications; Cover/reveal with supported native behavior | Covering the screen does not stop a broadcast or lock the Vault; show a separate explicit mic/camera/leave action |
+| People & activity | Role invitation review, private coordination, audience choice and consented transition to a public stage | Joining a private Space or owning a paid product does not grant public mic/camera consent |
+| Sharing & metadata | Review presented identity, recipients, selected attachments, publication scope, broadcast/recording visibility and later replay use | A gift, timed turn or game revival cannot widen recording rights or publish private drafts |
+| Location & identity | Deliberate alias/account linking and consented public identification | Room badges, supporter events and participation must not silently correlate private masks, contacts or precise location |
+| Devices & connected tools | Camera/mic status, device/session review and permissions for overlays, embeds or Forge connectors | Show actual platform support; overlays and payment events have no authority over private keys or device publishing |
+| My data & cleanup | Scoped viewing/muting history, export/retention and participant access controls | Public aggregate counts are separate from private histories; deletion cannot retract already published or downloaded copies |
+
+A temporary entertainment seat removal or revival remains a Blackout game action, distinct from moderator bans or private Space membership. Rejoining requires current eligibility and explicit device choices. Keep core privacy and recovery independent of gifts, points, purchases and character rank.
+
+Use contextual Blackmask protection links from relevant Blackout settings, private conversations and share/invitation review. Preserve Chats / Spaces / Vault and the six existing sections; no extra primary tab, identity authority, shared key store or plaintext handoff. Forge retains advanced authoring/setup with the persistent hub and narrow project references; FBM retains payment and entitlement authority.
+
+Acceptance includes private-to-public invitation, declined/revoked consent, covering while broadcasting, mic/camera stop and rejoin, permission denial, both WebViews/native lifecycle, notification previews, public counters without individual histories, third-party embed access, replay/clip permissions and selected-item sharing with the Vault locked. A private encrypted room does not establish that a public live broadcast or recording is end-to-end encrypted.
