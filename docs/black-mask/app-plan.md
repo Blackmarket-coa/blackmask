@@ -302,3 +302,10 @@ Blackmask is the everyday privacy/security home: Chats / Spaces / Vault stay pri
 Keep ordinary membership, sharing, policy selection, access reviews and incident decisions in Blackmask. Forge handles advanced preset/integration authoring, deployment, domains/TLS, host defenses, backup jobs and technical diagnostics through scoped APIs. Forge never receives decrypted Vault content or user keys as a side effect. Existing domain services remain authoritative; no duplicate messenger, map, identity or vault backend.
 
 This catalogue does not expand the current mobile release into a simultaneous promise of all 36 workflows. Choose complete slices and verify personal/organization isolation, guest/leave flows, failed/partial revocation, supported file sharing, key governance and real recovery. Core safety remains free; optional convenience enhancements are one-time purchases and hosted storage is the only recurring charge.
+
+## 18. Forge creation/setup and native use (2026-11-27)
+
+See [Blackmask–Forge integration](forge-integration.md) and [software map](software-map.md#7-complete-forge-product-map-and-creator-tool-alignment-2026-11-27). Advanced profile/template and compatible enhancement authoring, technical connectors, owned-host setup, diagnostics, backup jobs and isolated restore configuration belong in Forge. Applying protections, handling records, organization membership/access reviews, incident decisions, recovery and core privacy stay in Blackmask.
+
+Expose a permanent Forge hub beside Settings/Privacy and contextual links with exact authorized resource and return context. Test sample-data preview, version/permission compatibility and actual application state; no silent private payload or key transfer. The broader forty-feature Forge backlog is included for planning, not a change to first mobile release priorities or essential safety access.
+

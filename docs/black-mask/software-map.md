@@ -74,3 +74,12 @@ The [OSS research inventory](privacy-security-oss-research.md) links a 136-repos
 Current mobile release priorities stay in [app-plan.md](app-plan.md). Choose complete slices: personal protection/recovery, one small-team grant/revoke flow, one isolated document request, one cross-service access review, then advanced intake/approvals/succession only after key and authority design. The 36 workflows are a catalogue, not simultaneous release commitments.
 
 Related: [privacy controls](privacy-controls-plan.md), [individual and organization plan](individual-and-organization-security-plan.md), [problem–solution map](problem-solution-map.md), [monetization](monetization-plan.md), and [Forge software map](https://github.com/Blackmarket-coa/Forge/blob/master/SOFTWARE_MAP.md).
+
+## 7. Complete Forge product-map and creator-tool alignment (2026-11-27)
+
+The [Blackmask–Forge integration map](forge-integration.md) adds the session's remaining authoring, distribution and operational scope while preserving all 36 BM-P workflows above. Related patterns from the [full Forge product map](https://github.com/Blackmarket-coa/Forge/blob/master/PRODUCT_MAP.md) are reusable versioned profiles/templates, sample-data previews, reviewer roles, durable drafts, compatible asset insertion, scoped private/organization delivery, and tested backup/restore configuration.
+
+Keep everyday privacy/security use, organization access decisions, selected-item sharing and recovery in Blackmask. Forge houses advanced profile/schema authoring, technical connectors and authorized infrastructure operations. Preserve independent Vault locking and no private content in handoff/project/export/log defaults.
+
+Every applicable capability needs at least a hub entry or direct link, and context-specific links where useful. Verify template → package → FBM entitlement → compatible host application and source-to-Forge-to-source behavior before removing an existing interface. Capability support, applied configuration and actual effective protection remain distinct.
+
