@@ -14,6 +14,8 @@ in _this codebase_.
 
 ## Documents
 
+[Forge creation/setup integration](forge-integration.md) records advanced authoring, deployment, versioned profile/template delivery and contextual native entry/return requirements, complementing the software map and 36-workflow plan.
+
 **Payment clarification (2026-11-20):** One-time purchases are the rule for enhancements and finite services. Hosted storage is the only recurring charge. The [monetization plan](monetization-plan.md) governs this exception; dated no-subscription statements elsewhere refer to enhancement features.
 
 | Doc                                                                                    | What it is                                                                                                                                                                                                                                             |
@@ -127,3 +129,4 @@ repo boundary** and **Feature → subsystem map** sections, which orient you to 
 net-new. For product intent and the Blackout relationship, read [`product-strategy.md`](./product-strategy.md).
 The two load-bearing reuse decisions are that the **persona vault reuses the existing `Identity` cipher type**
 and that **email aliasing is already built** (the SimpleLogin forwarder); both are explained in depth there.
+
