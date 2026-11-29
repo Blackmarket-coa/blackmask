@@ -96,3 +96,9 @@ The [shared ten-gap register](ecosystem-gaps-and-app-ownership.md) records sourc
 Preserve the independent Vault lock and selected-item sharing. External editors/mail services must disclose actual encryption and access; Forge receives no decrypted Vault contents by default.
 
 Retain one-time enhancement ownership, the established applicable 3% coalition sale-fee direction after processing fees, and the intended self-hosted architecture. Keep existing hosted-storage exceptions and transaction-kind policies explicit; this planning update introduces no new fee or subscription. Close a gap only with an end-to-end workflow and recorded country/device/provider/configuration evidence, not a module name or successful connector request.
+
+## Coliseum research and creator work — November 29, 2026
+
+The [security companion](coliseum-research-and-creator-security.md) maps the [Blackout topic/Armory strategy](https://github.com/Blackmarket-coa/blackout/blob/develop/docs/coliseum/STRATEGY_AND_TOPIC_CATALOG.md) to existing BM-P14–BM-P18 sharing/project/intake workflows, BM-P24 connected-tool review, BM-P28–BM-P29 backups/data handling and BM-P33–BM-P36 creator/location/meeting/visual privacy. Preserve those existing IDs and service authorities.
+
+Permission-check private indexing, retrieval, export and selected publication; never leak a private source through public search or AI retrieval. Topic watches and personal muting stay private, crowd video and recording require explicit consent, and portable reputation discloses selected evidence only. Validate lost-device/key recovery independently for Matrix and Vault. Forge receives authorized references/configuration intent, not decrypted research or credentials.

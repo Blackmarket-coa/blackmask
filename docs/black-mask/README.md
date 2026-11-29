@@ -134,3 +134,7 @@ and that **email aliasing is already built** (the SimpleLogin forwarder); both a
 - [Blackmask responsibility map](software-map.md#ecosystem-business-and-organization-gaps--november-28-2026) — primary ownership of G04 plus explicit cross-app boundaries.
 
 The register is a planning snapshot. It does not promote partial or proposed capabilities to deployed or verified status.
+
+## Coliseum research and creator security — November 29, 2026
+
+[Research and creator security companion](coliseum-research-and-creator-security.md) applies the existing privacy/organization plan to private Armory material, explicit publication, AI/tool permissions, crowd consent, private topic watching and live/recorded creator work. [Full Blackout strategy](https://github.com/Blackmarket-coa/blackout/blob/develop/docs/coliseum/STRATEGY_AND_TOPIC_CATALOG.md) · [Creator-income research](https://github.com/Blackmarket-coa/blackout/blob/develop/docs/research/LIVESTREAM_CREATOR_INCOME_AND_RECORDED_VIDEO.md). These remain proposed integration requirements.
